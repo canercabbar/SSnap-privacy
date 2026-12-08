@@ -1,4 +1,4 @@
-# SSnap Privacy Policy
+# SSnap Support and Privacy Policy
 
 SSnap does not collect, transmit or share any personal data.
 
